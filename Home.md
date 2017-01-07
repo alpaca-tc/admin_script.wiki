@@ -1,1 +1,3 @@
-Welcome to the admin_script wiki!
+- [[Writing AdminScript]]
+- [[Authorization]]
+- [[Customize]]
