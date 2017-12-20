@@ -28,8 +28,8 @@ end
 ```
 module AdminScript
   class UserScript < AdminScript::Base
-    type_attribute :id, :integer
-    
+    attribute :id, :integer
+
     def perform
       return false unless invalid?
       self.location_url = url_helpers.user_path(id)
